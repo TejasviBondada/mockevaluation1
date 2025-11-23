@@ -6,7 +6,8 @@ function createWallet(){
         },
         checkBalance:function(){
             return balance;
-    }
+        }
+    };
 }
 
 let myWallet=createWallet();
